@@ -16,7 +16,7 @@ Strategy, all deterministic and standard-library only:
 - Volatility sizing: target weights are inverse-volatility, capped per
   symbol, and total exposure scales with market breadth (how many symbols
   pass the trend guard), so a broad selloff leaves most of the book in cash.
-- Risk exits checked every bar: a hard stop 6% below cost and a trailing
+- Risk exits checked every bar: a hard stop 7% below cost and a trailing
   stop that locks in gains once a position has been up 3%.
 - The opening bar buys a small equal basket of the whole universe so the
   book is never flat while the first momentum history builds; the first
